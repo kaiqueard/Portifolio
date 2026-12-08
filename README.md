@@ -40,6 +40,8 @@ Technologies: Python
 
 Modeling and implementation of a relational database (MySQL) for HealthGame, a game review platform that rates player reception and psychological impact, featuring analytical queries, views, access control, transactions, and index analysis.
 
+Technologies: MySQL
+
 [Access HEALTHGAME repository](https://github.com/kaiqueard/HEALTHGAME)
 
 ## Academic Activities
