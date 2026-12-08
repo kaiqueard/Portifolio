@@ -36,6 +36,12 @@ Technologies: Python
 
 [Access Rock-Paper-Scissors repository](https://github.com/kaiqueard/Jokenp-)
 
+## HEALTHGAME - MySQL
+
+Modeling and implementation of a relational database (MySQL) for HealthGame, a game review platform that rates player reception and psychological impact, featuring analytical queries, views, access control, transactions, and index analysis.
+
+[Access HEALTHGAME repository](https://github.com/kaiqueard/HEALTHGAME)
+
 ## Academic Activities
 
 Collection of fundamental exercises and projects developed during my academic journey, covering logic, web development, and structural programming concepts.
